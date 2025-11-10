@@ -1,3 +1,64 @@
-header{
+ body{
+    font-family: sans-serif;
+}
+ header{
     background: coral;
+    padding: 15px 20px;
+}
+nav{
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+}
+nav li{
+    display: inline;
+    margin-right: 15px;
+}
+nav a{
+    text-decoration: none;
+    padding: 10px;
+}
+nav a:hover{
+    background-color: darkred;
+    border-radius: 5px;
+    padding: 10px;
+}
+.hero{
+    background-image: url("../images/hero.png");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    height: 250px;
+    color: purple;
+}
+.hero h1{
+    font-size: 54px;
+}
+.hero p{
+    font-size: 32px;
+    color: blueviolet;
+}
+.hero a{
+    background-color: plum;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: purple;
+}
+main{
+    width: 90%;
+    margin: 30px auto;
+}
+section{
+    background-color: snow;
+    box-shadow: 0px 2px 5px goldenrod;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+h2  {
+    color: goldenrod;
+    text-align: center;
 }
